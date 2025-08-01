@@ -1,0 +1,38 @@
+# Common
+node_modules/
+.env
+.env.local
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional OS/IDE files
+.vscode/
+.idea/
+*.swp
+
+# Frontend build
+web-app/dist/
+web-app/build/
+web-app/.next/
+web-app/.turbo/
+web-app/.parcel-cache/
+web-app/.eslintcache
+web-app/node_modules
+
+# Backend build
+# backend/dist/
+backend/build/
+backend/*.tsbuildinfo
+backend/.env
+
+# Testing
+coverage/
+*.lcov
+
+# Others
+.cache/
+.pnpm-debug.log
+*.tgz
